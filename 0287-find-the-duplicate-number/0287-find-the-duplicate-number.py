@@ -5,5 +5,4 @@ class Solution:
             if i in seen:
                 return i
             seen.add(i)
-                
         
